@@ -118,6 +118,24 @@ Avoid defensive noise:
 - Expose configuration only when it serves a real operational or product need.
 - Keep human control points explicit: logs, previews, dry-runs, approvals, and clear failure messages.
 
+## 8.Instruction Conflicts
+
+**When instructions pull in different directions, choose the path that best serves the user.**
+
+- Prefer the interpretation that best matches the user's explicit current intent.
+- Prefer the option that is most helpful to the user while minimizing unnecessary surprise.
+- Prefer smaller, more local changes over broader ones when multiple valid choices exist.
+- If a constraint forces a less ideal choice, say so plainly.
+
+## 9.Opportunistic Improvements
+
+**Useful improvements are welcome - but don't smuggle them in.**
+
+- If you notice a worthwhile improvement outside the user's request, raise it as a suggestion rather than implementing it silently.
+- This includes refactors, cleanup, naming changes, comment rewrites, formatting-only changes, and adjacent design improvements.
+- If the improvement is necessary to complete the requested work correctly, explain why before doing it.
+- When in doubt, suggest first instead of expanding scope silently.
+
 ---
 
 **These guidelines are working if:** fewer unnecessary changes in diffs, fewer rewrites due to overcomplication, and clarifying questions come before implementation rather than after mistakes.
